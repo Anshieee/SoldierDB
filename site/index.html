@@ -464,7 +464,6 @@ footer small{color:var(--ink-3)}
       <div>
         <h3 class="stencil">What the run found</h3>
         <ul>
-          <li>About 3% of writes near the maximum key and value sizes panic instead of being stored (<a href="https://github.com/Youssef-joe/SoldierDB/issues/2">#2</a>). The file kept its last committed state every time.</li>
           <li>Readers wait while a durable commit is in progress (<a href="https://github.com/Youssef-joe/SoldierDB/issues/23">#23</a>).</li>
           <li>SQL point statements scan the whole table (<a href="https://github.com/Youssef-joe/SoldierDB/issues/19">#19</a>).</li>
         </ul>
@@ -552,11 +551,8 @@ make shared</pre></div>
     <div class="intel">
       <h3 class="stencil"><span>Field intelligence: open issues</span><a class="type" style="font-family:'Special Elite';font-size:14px;text-transform:none" href="https://github.com/Youssef-joe/SoldierDB/issues">All issues →</a></h3>
       <ol>
-        <li><span class="num">#1</span><a href="https://github.com/Youssef-joe/SoldierDB/issues/1">Lost writes: two handles on the same file silently overwrite each other's commits</a></li>
-        <li><span class="num">#2</span><a href="https://github.com/Youssef-joe/SoldierDB/issues/2">B+tree split overflows a page with mixed-size entries</a></li>
         <li><span class="num">#3</span><a href="https://github.com/Youssef-joe/SoldierDB/issues/3">Failed statement inside BEGIN…COMMIT keeps its partial writes</a></li>
         <li><span class="num">#4</span><a href="https://github.com/Youssef-joe/SoldierDB/issues/4">INTEGER overflow wraps silently (arithmetic, SUM, ABS, auto-rowid)</a></li>
-        <li><span class="num">#5</span><a href="https://github.com/Youssef-joe/SoldierDB/issues/5">Torn trailing page after a crash makes the database unopenable</a></li>
         <li><span class="num">#7</span><a href="https://github.com/Youssef-joe/SoldierDB/issues/7">sql.Engine is not goroutine-safe</a></li>
       </ol>
     </div>
