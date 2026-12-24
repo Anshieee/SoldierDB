@@ -105,4 +105,4 @@ jobs:
           sha256sum -- * > more.txt
           gh release download "$GITHUB_REF_NAME" -p checksums.txt
           cat more.txt >> checksums.txt && rm more.txt
-          gh release upload "$GITHUB_REF_NAME" -- * --clobber
+          gh release upload "$GITHUB_REF_NAME" --clobber -- *
