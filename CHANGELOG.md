@@ -9,6 +9,8 @@ may change the Go API. What to expect of files and of the C ABI is described in
 - `~/` at the start of a database path now means the home directory on Windows too (#73).
 - `EXPLAIN ANALYZE SELECT ...` runs the query and shows the rows, time and pages of
   every step of the plan (#57).
+- `COUNT`, `SUM`, `AVG`, `MIN` and `MAX` accept `DISTINCT`, as in `COUNT(DISTINCT city)`
+  (#58).
 
 ## 0.2.0
 
